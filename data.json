@@ -2,14 +2,14 @@
   "risultati2627": [],
   "stats2627": {
     "Roma": {
-      "pg": 15,
+      "pg": 16,
       "v": 8,
-      "n": 2,
+      "n": 3,
       "p": 5,
-      "gf": 45,
-      "gs": 26,
+      "gf": 47,
+      "gs": 28,
       "penalita": 0,
-      "forma": "SVVSP",
+      "forma": "VVSPP",
       "casa": {
         "pg": 8,
         "v": 5,
@@ -17,21 +17,21 @@
         "p": 1
       },
       "trasferta": {
-        "pg": 7,
+        "pg": 8,
         "v": 3,
-        "n": 0,
+        "n": 1,
         "p": 4
       }
     },
     "Como": {
-      "pg": 15,
+      "pg": 16,
       "v": 4,
       "n": 2,
-      "p": 9,
-      "gf": 30,
-      "gs": 42,
+      "p": 10,
+      "gf": 32,
+      "gs": 46,
       "penalita": 0,
-      "forma": "SSSSP",
+      "forma": "SSSPS",
       "casa": {
         "pg": 7,
         "v": 3,
@@ -39,25 +39,25 @@
         "p": 4
       },
       "trasferta": {
-        "pg": 8,
+        "pg": 9,
         "v": 1,
         "n": 2,
-        "p": 5
+        "p": 6
       }
     },
     "Juventus": {
-      "pg": 15,
+      "pg": 16,
       "v": 10,
-      "n": 0,
+      "n": 1,
       "p": 5,
-      "gf": 39,
-      "gs": 30,
+      "gf": 43,
+      "gs": 34,
       "penalita": 0,
-      "forma": "VVSSV",
+      "forma": "VVSSP",
       "casa": {
-        "pg": 8,
+        "pg": 9,
         "v": 7,
-        "n": 0,
+        "n": 1,
         "p": 1
       },
       "trasferta": {
@@ -68,14 +68,14 @@
       }
     },
     "Inter": {
-      "pg": 15,
+      "pg": 16,
       "v": 9,
-      "n": 1,
+      "n": 2,
       "p": 5,
-      "gf": 47,
-      "gs": 35,
+      "gf": 51,
+      "gs": 39,
       "penalita": 0,
-      "forma": "VVVVP",
+      "forma": "VVVPP",
       "casa": {
         "pg": 8,
         "v": 4,
@@ -83,24 +83,24 @@
         "p": 3
       },
       "trasferta": {
-        "pg": 7,
+        "pg": 8,
         "v": 5,
-        "n": 0,
+        "n": 1,
         "p": 2
       }
     },
     "Napoli": {
-      "pg": 15,
-      "v": 6,
+      "pg": 16,
+      "v": 7,
       "n": 3,
       "p": 6,
-      "gf": 30,
-      "gs": 35,
+      "gf": 34,
+      "gs": 37,
       "penalita": 0,
-      "forma": "PSSVP",
+      "forma": "SSVPV",
       "casa": {
-        "pg": 7,
-        "v": 3,
+        "pg": 8,
+        "v": 4,
         "n": 1,
         "p": 3
       },
@@ -112,19 +112,19 @@
       }
     },
     "Atalanta": {
-      "pg": 15,
+      "pg": 16,
       "v": 4,
       "n": 5,
-      "p": 6,
-      "gf": 31,
-      "gs": 41,
+      "p": 7,
+      "gf": 35,
+      "gs": 46,
       "penalita": 0,
-      "forma": "PSVVP",
+      "forma": "SVVPS",
       "casa": {
-        "pg": 7,
+        "pg": 8,
         "v": 3,
         "n": 2,
-        "p": 2
+        "p": 3
       },
       "trasferta": {
         "pg": 8,
@@ -134,18 +134,18 @@
       }
     },
     "Milan": {
-      "pg": 15,
+      "pg": 16,
       "v": 7,
-      "n": 3,
+      "n": 4,
       "p": 5,
-      "gf": 35,
-      "gs": 34,
+      "gf": 37,
+      "gs": 36,
       "penalita": 0,
-      "forma": "VPVSS",
+      "forma": "PVSSP",
       "casa": {
-        "pg": 7,
+        "pg": 8,
         "v": 4,
-        "n": 1,
+        "n": 2,
         "p": 2
       },
       "trasferta": {
@@ -156,14 +156,14 @@
       }
     },
     "Bologna": {
-      "pg": 15,
-      "v": 2,
+      "pg": 16,
+      "v": 3,
       "n": 4,
       "p": 9,
-      "gf": 13,
-      "gs": 27,
+      "gf": 18,
+      "gs": 31,
       "penalita": 0,
-      "forma": "SPSVP",
+      "forma": "PSVPV",
       "casa": {
         "pg": 8,
         "v": 2,
@@ -171,8 +171,8 @@
         "p": 3
       },
       "trasferta": {
-        "pg": 7,
-        "v": 0,
+        "pg": 8,
+        "v": 1,
         "n": 1,
         "p": 6
       }
@@ -724,70 +724,70 @@
           "squadra": "Juventus",
           "logo": "images/juventus.png",
           "mister": "Cristian Tartaro",
-          "punti": "30",
-          "fp": "1124",
-          "pg": 15,
+          "punti": "31",
+          "fp": "1208",
+          "pg": 16,
           "v": 10,
-          "n": 0,
+          "n": 1,
           "p": 5,
-          "gf": 39,
-          "gs": 30
+          "gf": 43,
+          "gs": 34
         },
         {
           "pos": "2",
           "squadra": "Inter",
           "logo": "images/inter.png",
           "mister": "Federico Burello",
-          "punti": "28",
-          "fp": "1139",
-          "pg": 15,
+          "punti": "29",
+          "fp": "1220.5",
+          "pg": 16,
           "v": 9,
-          "n": 1,
+          "n": 2,
           "p": 5,
-          "gf": 47,
-          "gs": 35
+          "gf": 51,
+          "gs": 39
         },
         {
           "pos": "3",
           "squadra": "Roma",
           "logo": "images/roma.png",
           "mister": "Kevin Di Bernardo",
-          "punti": "26",
-          "fp": "1143.5",
-          "pg": 15,
+          "punti": "27",
+          "fp": "1209.5",
+          "pg": 16,
           "v": 8,
-          "n": 2,
+          "n": 3,
           "p": 5,
-          "gf": 45,
-          "gs": 26
+          "gf": 47,
+          "gs": 28
         },
         {
           "pos": "4",
           "squadra": "Milan",
           "logo": "images/milan.png",
           "mister": "Nicola Marano",
-          "punti": "24",
-          "fp": "1115.5",
-          "pg": 15,
+          "punti": "25",
+          "fp": "1184",
+          "pg": 16,
           "v": 7,
-          "n": 3,
+          "n": 4,
           "p": 5,
-          "gf": 35,
-          "gs": 34
+          "gf": 37,
+          "gs": 36
         },
         {
           "pos": "5",
           "squadra": "Napoli",
           "logo": "images/napoli.png",
           "mister": "Alex Beltrame",
-          "punti": "21",
-          "fp": "969.5",
-          "pg": 15,
-          "v": 6,
+          "punti": "24",
+          "fp": "1048",
+          "pg": 16,
+          "v": 7,
           "n": 3,
           "p": 6,
-          "gf": 30,
-          "gs": 35
+          "gf": 34,
+          "gs": 37
         },
         {
           "pos": "6",
@@ -795,13 +795,13 @@
           "logo": "images/atalanta.png",
           "mister": "Kevin Sandri",
           "punti": "17",
-          "fp": "1024.5",
-          "pg": 15,
+          "fp": "1100",
+          "pg": 16,
           "v": 4,
           "n": 5,
-          "p": 6,
-          "gf": 31,
-          "gs": 41
+          "p": 7,
+          "gf": 35,
+          "gs": 46
         },
         {
           "pos": "7",
@@ -809,13 +809,13 @@
           "logo": "images/como.png",
           "mister": "Denis Mascherin",
           "punti": "14",
-          "fp": "1028",
-          "pg": 15,
+          "fp": "1098",
+          "pg": 16,
           "v": 4,
           "n": 2,
-          "p": 9,
-          "gf": 30,
-          "gs": 42
+          "p": 10,
+          "gf": 32,
+          "gs": 46
         },
         
         {
@@ -823,14 +823,14 @@
           "squadra": "Bologna",
           "logo": "images/bologna.png",
           "mister": "Aidan Conti",
-          "punti": "10",
-          "fp": "1032.5",
-          "pg": 15,
-          "v": 2,
+          "punti": "13",
+          "fp": "1115.5",
+          "pg": 16,
+          "v": 3,
           "n": 4,
           "p": 9,
-          "gf": 13,
-          "gs": 27
+          "gf": 18,
+          "gs": 31
         },
         {
           "pos": "2",
